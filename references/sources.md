@@ -2,6 +2,17 @@
 
 Consult this file when explaining a writing recommendation or choosing between conflicting conventions. The sources below supply complementary guidance on reasoning, prose, equations, captions, and qualification.
 
+## Contents
+
+- [Scientific argument and prose](#scientific-argument-and-prose)
+- [Scientific English guides](#scientific-english-guides)
+- [Physics and mathematical exposition](#physics-and-mathematical-exposition)
+- [Figures and captions](#figures-and-captions)
+- [Qualification and conclusions](#qualification-and-conclusions)
+- [Existing AI writing skills consulted](#existing-ai-writing-skills-consulted)
+- [Decisions where guidance differs](#decisions-where-guidance-differs)
+- [Physics background for the examples](#physics-background-for-the-examples)
+
 ## Scientific argument and prose
 
 - **Sayer, E. J. (2019).** [The essentials of effective scientific writing – A revised alternative guide for authors](https://doi.org/10.1111/1365-2435.13391). *Functional Ecology*, 33, 1576–1579. Reader-centered structure, paragraph purpose, precise expression, and distinctions between evidence and speculation.
@@ -13,6 +24,16 @@ Consult this file when explaining a writing recommendation or choosing between c
 - **Carandini, M. (2022).** [Some Tips for Writing Science](https://doi.org/10.1523/ENEURO.0497-22.2022). *eNeuro*, 9. Organize around a question, use informative paragraph openings, and keep terminology consistent.
 - **Kallestinova, E. D. (2011).** [How to Write Your First Research Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC3178846/). *Yale Journal of Biology and Medicine*, 84, 181–190. Separate structural revision from sentence editing; explain findings, alternatives, and limitations in a coherent discussion.
 - **Pautasso, M. (2013).** [Ten Simple Rules for Writing a Literature Review](https://doi.org/10.1371/journal.pcbi.1003149). *PLOS Computational Biology*, 9, e1003149. Synthesize a literature around questions and evaluate one's own contribution fairly.
+
+## Scientific English guides
+
+The following guides were consulted in the supplied full-text conversions. Page references below use printed pagination; conversion page headings count the scanned pages. The guidance is paraphrased and integrated by writing task. Each source contributes different parts of the workflow.
+
+- **Brittman, F. (undated).** *The Most Common Habits from more than 200 English Papers written by Graduate Chinese Engineering Students*. A 17-page guide. “Very long sentences” (pp. 4–6), advice on sentence openings and emphasis (pp. 6–7), “In this paper / in this study” (p. 9), and Section 2 (pp. 12–13) inform checks for overloaded sentences, delayed main clauses, unclear references, redundant wording, and distracting metadiscourse. Printed and scan page numbers coincide. Use the examples as diagnostics, with wording determined by the scientific meaning and local context.
+- **Howe, S., and Henriksson, K. (2007; updated with corrections 2014).** *PhraseBook for Writing Papers and Research in English*, 4th ed. The Whole World Company / EnglishforResearch.com. “University and research writing” (pp. 3–5), “Avoiding colloquial language” (pp. 5–6), “Avoiding tautology” (pp. 10–11), and “Referring to yourself” (pp. 11–13) inform consistency, register, economy, and authorship. The phrase sections on qualifying (p. 190), hypotheses and probability (p. 207), linking text (p. 219), presenting results (p. 222), and interpreting findings (p. 226) inform expression choices by function. For Arabic-numbered pages, add 12 to obtain the scan page. Treat phrase alternatives as contextual options.
+- **Glasman-Deal, H.** *Science Research Writing for Native and Non-Native Speakers of English*, 2nd ed. World Scientific, paperback ISBN 9781786347848. The Introduction (pp. xiii–xxi; scan pp. 14–22), “Passive/Active choices” (§1.5.3, pp. 64–65), and “Checklist and Tips” (§§8.1–8.4, pp. 315–329) inform audience assumptions, planning from successful articles, identifiable paragraph and sentence functions, information flow, terminology, and claim strength. Particularly relevant are information relevance (p. 316), paragraph function (p. 317), sentence order and density (pp. 318–319), connectors (pp. 319–320), grammar and agency (pp. 321–323), vocabulary accuracy (pp. 326–327), and ownership and certainty (p. 329). For Arabic-numbered pages, add 29 to obtain the scan page. Paragraph planning and known-to-new information flow are chiefly supported by this source.
+
+The integration uses independently written operational instructions. The books' full texts, phrase banks, exercises, and sample passages are not included in the skill. Source publications retain their own rights.
 
 ## Physics and mathematical exposition
 
@@ -51,13 +72,19 @@ These implementations informed the review of redundant caveats and formulaic pro
 
 ## Decisions where guidance differs
 
-**Qualifications.** The operational definition in the main file concerns qualifications that add no useful information. Scientific uncertainty can involve several distinct issues in one sentence. Identify each issue before shortening it. Preserve the evidence relationship when replacing a verb; changing “suggests” to “demonstrates” changes the claim.
+**Qualifications and drafting stance.** Establish direct, informative writing before drafting. Select the actual proposition and its consequential conditions first, so qualifications enter where they affect the meaning. The final review checks this stance. Scientific uncertainty can involve several distinct issues in one sentence; preserve each relevant issue. The operational definition of defensive padding concerns qualifications that add no useful information. Preserve the evidence relationship when replacing a verb; changing “suggests” to “demonstrates” changes the claim.
 
 **Endings.** Use the final sentence for the paper's actual answer. A null result, a failed model, or the inability to distinguish mechanisms can be that answer. Repeated disclaimers after an already scoped finding add little. A specific unresolved question can be valuable when it follows from the result.
 
 **Caption openings.** Guides differ on whether to open with the subject or with a finding, and on how much interpretation belongs in the caption. Follow the target venue and figure's function. In either form, make the panel descriptions and scientific conditions accurate.
 
-**Style preferences.** Authors differ on first person, passive voice, title form, paragraph length, and wording. Use these suggestions as editing options. Adopt the choice that makes the physical meaning clearest for the intended reader.
+**Style preferences and information order.** Authors differ on first person, passive voice, title form, paragraph length, and wording. Choose according to scientific meaning, agency, the intended reader, and the venue. Brittman's advice to expose the main clause and Glasman-Deal's preference for known information first can work together: begin from a useful anchor while keeping the main subject and action accessible. Preserve opening conditions when they establish needed scope. Glasman-Deal's reported sentence and paragraph length averages are descriptive reference points, not universal limits.
+
+**Terminology and continuity.** Gopen and Swan explain how context and sentence structure help readers follow an argument; Sayer and Glasman-Deal emphasize paragraph purpose and stable terms. Use these principles to expose relationships among concepts and repair missing premises. Retain technical language needed for precision and repeat a term when it denotes the same concept. PhraseBook alternatives do not establish that technical terms are interchangeable. Judge density by the explanation required, rather than a fixed word or terminology limit.
+
+**Interpreting data and choosing phrases.** Explain how evidence bears on the question when that relation is needed for understanding. Ground evaluations in a comparison or criterion; avoid adding praise or an interpretation to every number. Treat evaluative openers and phrase-bank expressions as options for a specific purpose. The skill's direct writing stance takes precedence over decorative signposting. Distinguish statistical significance, effect size, physical relevance, and practical importance; replacing “important” with “significant” or “essential” can change the meaning.
+
+**Learning from published articles.** Study organizational functions, information order, and genre conventions in relevant articles. Use those observations to plan the present argument, with the current evidence determining its claims and structure. A published example is a useful model, not authority for unsupported inference or a mandatory wording template.
 
 **Source quality.** A writing guide can contain weak advice. For example, Lippi's 2017 [personal perspective](https://doi.org/10.21037/atm.2017.07.43) suggests leaving some limitations for reviewers to identify. The present skill requires consequential limitations to be stated where they affect interpretation. Other guides' fixed word counts, categorical word bans, and statistical shortcuts are evaluated in the same way.
 
@@ -77,4 +104,4 @@ These papers anchor the concepts used in the nine cases. The transport figure, t
 | 8 | Boyle et al. (2019), [The SXS Collaboration catalog of binary black hole simulations](https://doi.org/10.1088/1361-6382/ab34e2). [Author manuscript](https://arxiv.org/html/1904.04831v2). | Resolution and extraction checks for numerical-relativity waveforms. |
 | 9 | ATLAS Collaboration (2024), [Observation of quantum entanglement with top quarks at the ATLAS detector](https://doi.org/10.1038/s41586-024-07824-z). [Open article](https://pmc.ncbi.nlm.nih.gov/articles/PMC11410654/). | The selected mass interval, reported significance, and particle-level separability threshold. |
 
-Source links and editions reviewed on 20 November 2026.
+Existing source links and editions reviewed on 20 November 2026. The three supplied scientific English guides and their integration were reviewed on 27 November 2026.

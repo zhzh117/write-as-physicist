@@ -2,7 +2,7 @@
 
 An agent skill for drafting and revising physics papers, theses, abstracts, figure captions, and technical explanations in English or Chinese.
 
-The skill helps make the physical question, evidence, and result easy to follow. It covers argument structure, precise claims, equation exposition, readable captions, and natural prose across theoretical, computational, and experimental physics.
+The skill follows a writing workflow: establish the task and evidence, calibrate the claims, adopt a direct writing stance before drafting, plan the document, develop connected prose, integrate equations and figures, and review the result. It applies across theoretical, computational, and experimental physics.
 
 ## What it helps with
 
@@ -10,7 +10,7 @@ The skill helps make the physical question, evidence, and result easy to follow.
 - **Match claims to evidence.** Preserve assumptions, uncertainty, numerical controls, measurement limits, and the distinction between results and interpretations.
 - **Explain equations and figures.** Introduce physical meaning, define notation, and make panels, conditions, processing, and uncertainties readable.
 - **Edit faithfully.** Preserve quantities, units, signs, citations, and the author's useful voice; identify missing facts separately from manuscript prose.
-- **Remove empty prose.** Reduce inflated language, repetitive hedging, anticipatory disclaimers, and generic closing remarks while retaining qualifications that affect the science.
+- **Write directly from the first draft.** State the scientific content and its consequential conditions without inflated language, repetitive hedging, anticipatory disclaimers, or generic closing remarks; verify this stance during review.
 
 The complete guidance is in [SKILL.md](SKILL.md). [Nine worked examples](references/examples.md) cover condensed matter, statistical physics, and high-energy or gravitational physics, with theory, computation, and experiment represented in each group.
 
@@ -78,11 +78,7 @@ The examples in `references/examples.md` distinguish reported physics from illus
 
 ## Sources and acknowledgments
 
-The skill draws on scientific writing literature, physics exposition guides, and published research. The [source notes](references/sources.md) document these sources and the editorial choices made for this project.
-
-Kiterlin’s [anti-defensive-writing](https://github.com/Kiterlin/anti-defensive-writing) informed the checks for redundant caveats, stacked hedges, anticipatory denials, and necessary scope. Siqi Chen’s humanizer](https://github.com/blader/humanizer) informed the checks for formulaic transitions, inflated language, repetitive structures, and chat-style filler. These editorial ideas were incorporated into separately written scientific-writing guidance. The physics examples and figure-caption instructions were developed for this project from the cited literature.
-
-Both referenced projects are distributed under the MIT License.
+The skill draws on scientific writing literature, physics exposition guides, and published research. The [source notes](references/sources.md) explain the relevant guidance and how differing conventions are handled. They also acknowledge [anti-defensive-writing](https://github.com/Kiterlin/anti-defensive-writing) and [humanizer](https://github.com/blader/humanizer) as references for reviewing redundant caveats and formulaic prose.
 
 ## Contributing
 
