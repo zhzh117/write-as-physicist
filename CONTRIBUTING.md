@@ -1,36 +1,34 @@
 # Contributing
 
-Contributions should help readers follow the physics and help authors preserve the meaning of their work. Useful changes include clearer instructions, corrected references, better examples, and more accurate installation guidance.
+Contributions should help readers follow the physics and preserve the meaning of the author's work.
 
 ## Report a writing problem
 
-Open an issue with enough context to reproduce the problem:
+Open an issue with publicly shareable or synthetic material:
 
-1. The writing task, audience, and output language.
-2. A short source passage and the prompt used.
-3. The relevant output and a specific explanation of what went wrong.
-4. The host, model if known, and repository revision or download date.
+1. Task, audience, and output language.
+2. Source passage and prompt.
+3. Output and what went wrong.
+4. Host, model (if known), and repository revision or date.
 
-Use material you can share publicly. A synthetic example is useful when a manuscript or dataset is confidential. For an installation problem, include the host version, folder layout, and error message.
+For installation issues, include host version, folder layout, and error message.
 
 ## Propose a change
 
-Keep each pull request focused on one issue. Explain the reason for the change, show the relevant before-and-after text, and describe how you checked it.
+Keep each pull request focused on one issue, showing the rationale, before-and-after text, and how you verified it:
 
-For changes to the writing guidance:
+- Preserve distinctions among observations, calculations, inferences, and proposals.
+- Retain qualifications that affect evidence, scope, or interpretation.
+- Span varied physics fields in examples and mark illustrative numbers explicitly.
+- Anchor scientific claims in primary sources recorded in `references/sources.md`.
+- Keep `SKILL.md` concise; place extended examples in `references/examples.md`.
 
-- Preserve the distinction between observations, calculations, inferences, and proposals.
-- Retain qualifications that affect the evidence, scope, or interpretation.
-- Choose examples across physics fields and identify illustrative numbers explicitly.
-- Link added scientific claims to primary sources and record source details in `references/sources.md`.
-- Keep the instructions concise and place extended examples in `references/examples.md`.
-
-Keep repository documentation in English. Chinese passages may be used when the wording itself is the subject of an example.
+Keep repository documentation in English; Chinese passages may be used when Chinese wording is the subject of an example or evaluation.
 
 ## Check the change
 
-Read the affected passage in context, check relative links and file paths, and preserve valid YAML frontmatter. When a change affects writing behavior, try a representative task and include the prompt, relevant input and output, and any material unresolved issue. Documentation-only changes need a content and link check.
+Verify relative links, anchors, and YAML frontmatter. For guidance changes that affect output behavior, run the relevant cases in `evals/evals.json` and include the test prompt and output.
 
 ## Licensing
 
-Submit contributions under this repository's [MIT License](LICENSE). Include attribution and applicable license information for any material adapted from another source.
+Contributions are submitted under the [MIT License](LICENSE); include attribution and license details for any adapted third-party material.

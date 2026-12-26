@@ -1,6 +1,6 @@
 # Worked examples
 
-Choose a case by its writing task. Figures and benchmarks marked illustrative are teaching inputs; [primary sources](sources.md#physics-background-for-the-examples) supply the physical context.
+[Primary sources](sources.md#physics-background-for-the-examples) anchor the physics; items marked illustrative use synthetic teaching inputs.
 
 | Field | Theory | Computation | Experiment |
 | --- | --- | --- | --- |
@@ -8,7 +8,7 @@ Choose a case by its writing task. Figures and benchmarks marked illustrative ar
 | Statistical physics | [4. Anomalous spin transport](#4-statistical-physics-theory) | [5. Trajectory-ensemble caption](#5-statistical-physics-computation) | [6. Active-matter mechanisms](#6-statistical-physics-experiment) |
 | High energy / gravity | [7. Tidal Love coefficients](#7-gravity-theory) | [8. Waveform comparison](#8-gravity-computation) | [9. Collider entanglement](#9-high-energy-experiment) |
 
-Additional cross-genre and bilingual examples: [10. Chinese transport discussion](#10-chinese-transport-discussion), [11. Introduction gap and contribution (de-AI)](#11-introduction-gap-and-contribution), [12. Discussion and Conclusion without echoing Results](#12-discussion-and-conclusion-without-echoing-results).
+Cross-genre and bilingual cases: [10. Chinese transport discussion](#10-chinese-transport-discussion), [11. Introduction gap and contribution](#11-introduction-gap-and-contribution), [12. Discussion and Conclusion without echoing Results](#12-discussion-and-conclusion-without-echoing-results).
 
 ## 1. Condensed matter theory
 
@@ -22,7 +22,7 @@ Additional cross-genre and bilingual examples: [10. Chinese transport discussion
 
 > The specified projected interactions admit exact Laughlin-type ground states in the isolated Chern band of this chiral model.
 
-Attach “exact” to the construction and its model assumptions rather than generalizing to the full experimental material.
+Attach “exact” to the construction and model assumptions rather than generalizing to the experimental material.
 
 ## 2. Condensed matter computation
 
@@ -36,7 +36,7 @@ Attach “exact” to the construction and its model assumptions rather than gen
 
 > After extrapolating both observables in $\chi$, increasing $D$ from 4 to 8 changes the energy per site by less than $10^{-4}J$, while $\xi$ grows from 4 to 11 lattice spacings. These calculations do not establish a gapped phase.
 
-Name the observable and numerical control separately. Here the negative statement resolves a live scientific issue (gap vs. criticality). In these optimized states, finite $D$ can truncate critical correlations; PEPS also admit critical finite-$D$ constructions.
+Separate observable and numerical control. The negative statement resolves a live issue (gap vs. criticality): finite $D$ truncates critical correlations in optimized iPEPS, even though critical finite-$D$ PEPS constructions exist.
 
 ## 3. Condensed matter experiment
 
@@ -44,7 +44,7 @@ Name the observable and numerical control separately. Here the negative statemen
 
 > **Figure 1. Transport in rhombohedral pentalayer graphene on hexagonal boron nitride at 30 mK.** The gate-induced displacement field is fixed at $D/\epsilon_0=0.92$ V/nm, positive toward the aligned substrate. (a) Hall resistance magnitude $|R_{xy}|$ and (b) longitudinal resistance $R_{xx}$ versus moiré filling $\nu$ (electrons per moiré cell), at perpendicular magnetic fields $B=+0.1$ T (blue) and $-0.1$ T (orange). Resistances are in units of $h/e^2$. The dashed line in (a) marks $3h/(2e^2)$.
 
-State the supplied fields, units, and panel encodings directly, and include uncertainty definitions whenever uncertainties are displayed.
+State supplied fields, units, and encodings directly; define uncertainties whenever displayed.
 
 ## 4. Statistical physics theory
 
@@ -58,7 +58,7 @@ State the supplied fields, units, and panel encodings directly, and include unce
 >
 > where $L$ is chain length, $f_{\mathrm{KPZ}}$ has unit integral, and $\Gamma$ is nonuniversal. The spin-correlation profile therefore broadens as $t^{2/3}$.
 
-Identify the observable, normalization, units, limits, and status of the expression. An asymptotic ansatz and an exact finite-time identity make different claims.
+Specify observable, normalization, units, order of limits, and status (asymptotic ansatz vs. exact identity).
 
 ## 5. Statistical physics computation
 
@@ -66,7 +66,7 @@ Identify the observable, normalization, units, limits, and status of the express
 
 > **Figure 2. Activity in biased East-model trajectories.** Periodic chains use equilibrium concentration parameter $c=0.1$ and attempt time $\tau_0$, starting from equilibrium conditioned on at least one excitation. Relative to the unbiased distribution $P_0$, trajectory weights are $P_s\propto P_0e^{-sK}$; $K$ counts configuration changes and $s$ is dimensionless. Mean activity $k=\langle K\rangle_s/(Nt_{\mathrm{obs}})$, in $\tau_0^{-1}$, is plotted versus $s$. (a) $N=64,128,256$ sites at $t_{\mathrm{obs}}=1000\tau_0$. (b) $t_{\mathrm{obs}}=500,1000,2000\tau_0$ at $N=256$. Shading gives pointwise 95% bootstrap intervals from 20 independent run means per setting.
 
-Check autocorrelation and sampling convergence; with cloning, assess population bias and use independent runs as replicates. Examine finite-size and finite-time behavior before claiming a singular limit.
+Distinguish independent runs from correlated samples, and check finite-size and finite-time scaling before claiming a singular limit.
 
 ## 6. Statistical physics experiment
 
@@ -80,7 +80,7 @@ Check autocorrelation and sampling convergence; with cloning, assess population 
 
 > Particle speed decreases with local area fraction. The model reproduces coexistence and moving interfaces, supporting a motility-driven explanation. Lubrication interactions remain a proposed microscopic origin of the slowing.
 
-Keep the observed behavior direct. Distinguish measurement, model-supported explanation, and microscopic conjecture.
+Distinguish direct observation, model-supported explanation, and microscopic conjecture.
 
 ## 7. Gravity theory
 
@@ -94,7 +94,7 @@ Keep the observed behavior direct. Distinguish measurement, model-supported expl
 
 > The conservative static Love coefficients vanish for Kerr black holes in four-dimensional classical general relativity.
 
-The coefficient, response regime, theory, and dimensionality already scope the result. End there.
+The coefficient, regime, theory, and dimension already scope the result; stop there.
 
 ## 8. Gravity computation
 
@@ -108,7 +108,7 @@ The coefficient, response regime, theory, and dimensionality already scope the r
 
 > For this configuration and alignment, the analytic model differs from the numerical merger phase by 0.20 rad, exceeding the tested resolution and extraction variations of 0.02 and 0.01 rad.
 
-Report variations as variations rather than formal standard deviations. A quantitative error bound or statistical significance requires its own analysis; identify the model comparison being made.
+Report tested variations as variations, not formal standard deviations, and scope the comparison to the alignment and configuration.
 
 ## 9. High-energy experiment
 
@@ -120,9 +120,9 @@ Report variations as variations rather than formal standard deviations. A quanti
 
 **Revision**
 
-> The selected top-pair sample exhibits spin entanglement, with the no-entanglement hypothesis excluded at more than five standard deviations.
+> The selected top-pair sample shows spin entanglement, with the no-entanglement hypothesis excluded at more than five standard deviations.
 
-The witness tests separability, not a Bell inequality. Preserve the tested hypothesis, selected phase space, and reported strength. Use the threshold corresponding to the observable's reconstruction level.
+A separability witness is not a Bell test; preserve the tested hypothesis, phase-space cut, reconstruction-level threshold, and significance.
 
 ## 10. Chinese transport discussion
 
@@ -134,11 +134,11 @@ The witness tests separability, not a Bell inequality. Preserve the tested hypot
 
 > 在低温磁阻测量中，电阻率明显下降，呈现与超导转变相符的特征；拟合得到转变温度 $T_c = (1.8 \pm 0.1)\text{ K}$。这一行为偏离简单金属的输运特征，可能与体系中的关联电子态有关。现有输运测量尚不足以确定微观配对机制，也未能排除竞争序的参与。
 
-Remove defensive openers and repeated denials (`需要强调的是`, `严格来说`, `当然，这并不意味着`, `这并不代表`), unsupported praise (`较强的鲁棒性`), and the generic closing sentence. Calibrate `证明` to the supplied evidence, replace `显著` with `明显` where no statistical test is given, parenthesize the value with uncertainty before the unit, and write directly from the supplied facts without appending a missing-data checklist.
+Cut defensive openers and repeated denials (`需要强调的是`, `严格来说`, `当然，这并不意味着`, `这并不代表`), unsupported praise (`较强的鲁棒性`), and generic future-work boilerplate. Calibrate `证明` to the supplied evidence, use `明显` rather than unverified `显著`, parenthesize `(1.8 ± 0.1) K`, and omit missing-data checklists.
 
 ## 11. Introduction gap and contribution
 
-**Illustrative draft (typical AI framing)**
+**Illustrative draft (AI framing)**
 
 > Two-dimensional discrete spin models illustrate how symmetry breaking gives way to topological order as the number of states increases. However, whether the two transitions remain cleanly separated remains elusive due to finite-size effects. To bridge this gap, here we test the separation of $T_1$ and $T_2$, characterize the algebraic spin correlations between them, and track the evolution of the specific-heat signature.
 
@@ -146,11 +146,11 @@ Remove defensive openers and repeated denials (`需要强调的是`, `严格来�
 
 > Unlike the 2D Ising and three-state Potts models, the six-state clock model has an intermediate critical phase between a lower $\mathbb{Z}_6$ symmetry-breaking transition at $T_1$ and an upper vortex-unbinding transition at $T_2$. On small lattices, finite-size broadening blurs the specific-heat shoulder near $T_1$ against the non-critical peak above $T_2$, making the separation hard to resolve. We simulate lattices from $L = 32$ to $256$ to track how $T_1$, $T_2$, and the intermediate correlation exponent $\eta(T)$ separate with size.
 
-Replace the sweeping textbook opener, stock gap phrase (`remains elusive`, `To bridge this gap`), and forced roadmap triad with the concrete physical contrast, the obstacle on small lattices, and one direct statement of what the calculation does.
+Replace textbook throat-clearing, stock gap clichés (`remains elusive`, `To bridge this gap`), and three-verb roadmaps with the concrete contrast, small-lattice obstacle, and actual calculation.
 
 ## 12. Discussion and Conclusion without echoing Results
 
-**Illustrative inputs:** Results already reported $T_1/J = 0.70 \pm 0.02$, $T_2/J = 0.90 \pm 0.01$, $\eta = 0.18 \pm 0.01$ at $T/J = 0.80$ ($L=256$), and sharper $C_v$ separation at $L=128, 256$ compared with $L=32, 64$. The $\chi_6$ peak still drifts slightly with $L$.
+**Illustrative inputs:** Results reported $T_1/J = 0.70 \pm 0.02$, $T_2/J = 0.90 \pm 0.01$, $\eta = 0.18 \pm 0.01$ at $T/J = 0.80$ ($L=256$), sharper $C_v$ separation at $L=128, 256$ than $L=32, 64$, and a slight $\chi_6$ peak drift with $L$.
 
 **Draft (cross-section echo)**
 
@@ -164,4 +164,4 @@ Replace the sweeping textbook opener, stock gap phrase (`remains elusive`, `To b
 >
 > **Conclusion.** Over the simulated sizes, the 2D six-state clock model shows two transitions separated by a critical phase whose correlation exponent matches the BKT-like boundaries. Larger-lattice scaling of $\chi_6$, $U_6$, and the order parameter would tighten the thermodynamic-limit estimate of $T_1$.
 
-Do not copy the full numerical payload from Results into Discussion and Conclusion, cut synthetic wrappers (`Together with..., these observables point to...`), state the finite-size scope caveat once instead of repeating it in every section, and end on the specific measurement or calculation that resolves the open drift.
+Do not copy the Results numerical list into Discussion and Conclusion; cut synthetic wrappers (`Together with..., these observables point to...`), state the finite-size scope caveat once, and end on the specific calculation addressing the remaining drift.

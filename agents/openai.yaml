@@ -1,8 +1,7 @@
 interface:
   display_name: Write As Physicist
-  short_description: Clear scientific prose, precise claims, readable figures
-  default_prompt: Use $write-as-physicist to revise this scientific draft for clear
-    reasoning, precise claims, and natural prose.
+  short_description: Clear physics prose, precise claims, equations, and captions
+  default_prompt: Use $write-as-physicist to revise this physics draft for clear reasoning, calibrated claims, and direct prose.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:
