@@ -90,7 +90,7 @@ These implementations informed the review of redundant caveats and formulaic pro
 
 ## Physics background for the examples
 
-These papers anchor the concepts used in the nine cases. The transport figure, trajectory-sampling settings, iPEPS benchmark numbers, and waveform phase differences are illustrative teaching inputs.
+These papers anchor the concepts used in the worked cases. Case 10 is a synthetic Chinese teaching passage; the transport figure, trajectory-sampling settings, iPEPS benchmark numbers, waveform phase differences, and clock-model Monte Carlo numbers in Cases 11–12 are illustrative teaching inputs.
 
 | Case | Primary source | Relevant content |
 | --- | --- | --- |
@@ -103,5 +103,6 @@ These papers anchor the concepts used in the nine cases. The transport figure, t
 | 7 | Ivanov and Zhou (2023), [Vanishing of Black Hole Tidal Love Numbers from Scattering Amplitudes](https://doi.org/10.1103/PhysRevLett.130.091403). | Conservative static response coefficients in four-dimensional general relativity. |
 | 8 | Boyle et al. (2019), [The SXS Collaboration catalog of binary black hole simulations](https://doi.org/10.1088/1361-6382/ab34e2). [Author manuscript](https://arxiv.org/html/1904.04831v2). | Resolution and extraction checks for numerical-relativity waveforms. |
 | 9 | ATLAS Collaboration (2024), [Observation of quantum entanglement with top quarks at the ATLAS detector](https://doi.org/10.1038/s41586-024-07824-z). [Open article](https://pmc.ncbi.nlm.nih.gov/articles/PMC11410654/). | The selected mass interval, reported significance, and particle-level separability threshold. |
+| 11–12 | José, J. V., Kadanoff, L. P., Kirkpatrick, S., and Nelson, D. R. (1977), [Renormalization, vortices, and symmetry-breaking perturbations in the two-dimensional planar model](https://doi.org/10.1103/PhysRevB.16.1217), *Physical Review B*, 16, 1217–1248. | Two-transition BKT-like critical phase and boundary correlation exponents ($\eta = 1/9$ and $1/4$) for sixfold anisotropy ($q = 6$). |
 
 Existing source links and editions reviewed on 20 November 2026. The three supplied scientific English guides and their integration were reviewed on 27 November 2026.

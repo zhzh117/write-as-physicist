@@ -9,10 +9,10 @@ The skill follows a writing workflow: establish the task and evidence, calibrate
 - **Build the argument.** Connect the question, observations or calculations, and supported conclusion; give each section and paragraph a clear purpose.
 - **Match claims to evidence.** Preserve assumptions, uncertainty, numerical controls, measurement limits, and the distinction between results and interpretations.
 - **Explain equations and figures.** Introduce physical meaning, define notation, and make panels, conditions, processing, and uncertainties readable.
-- **Edit faithfully.** Preserve quantities, units, signs, citations, and the author's useful voice; identify missing facts separately from manuscript prose.
+- **Edit faithfully.** Work strictly from the supplied material—preserve quantities, units, signs, equations, citations, and the author's useful voice, flagging suspected formula inconsistencies at delivery without altering them in the text.
 - **Write directly from the first draft.** State the scientific content and its consequential conditions without inflated language, repetitive hedging, anticipatory disclaimers, or generic closing remarks; verify this stance during review.
 
-The complete guidance is in [SKILL.md](SKILL.md). [Nine worked examples](references/examples.md) cover condensed matter, statistical physics, and high-energy or gravitational physics, with theory, computation, and experiment represented in each group.
+The complete guidance is in [SKILL.md](SKILL.md). [Twelve worked examples](references/examples.md) cover condensed matter, statistical physics, and high-energy or gravitational physics, with theory, computation, and experiment represented in each group, plus Chinese calibration and full-draft de-AI examples.
 
 ## Installation
 
@@ -69,8 +69,9 @@ The examples in `references/examples.md` distinguish reported physics from illus
 | File | Purpose |
 | --- | --- |
 | [SKILL.md](SKILL.md) | Core instructions and skill metadata. |
-| [references/examples.md](references/examples.md) | Nine worked writing examples. |
+| [references/examples.md](references/examples.md) | Twelve worked writing examples. |
 | [references/sources.md](references/sources.md) | Writing guides, physics sources, and editorial decisions. |
+| [evals/](evals/) | Regression prompts, checkpoints, and verification summary. |
 | [agents/openai.yaml](agents/openai.yaml) | OpenAI host display and invocation metadata. |
 | [assets/icon.svg](assets/icon.svg) | Skill icon. |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to report problems and propose improvements. |

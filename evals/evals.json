@@ -1,0 +1,65 @@
+{
+  "skill_name": "write-as-physicist",
+  "evals": [
+    {
+      "id": 1,
+      "name": "zh-claim-calibration-and-stance",
+      "prompt": "请帮我修改下面这段凝聚态实验论文（中文）的讨论与结论段落，使其更清晰自然，适合期刊投稿：\n\n需要强调的是，在我们的输运测量中，我们对双层过渡金属硫族化合物样品进行了低温磁阻实验，观察到了电阻率的显著下降，这证明了系统发生了超导转变。严格来说，这并不是简单的金属行为，而是与关联电子态密切相关的现象。当然，这并不意味着我们已经完全理解了其中的微观配对机制，这并不代表排除了所有竞争序的可能性。拟合得到的转变温度 Tc = 1.8 K ± 0.1 K，该结果展示了较强的鲁棒性，表明了该现象的重要意义。未来当然仍需进一步的实验和理论研究来全面阐明这一复杂系统的物理本质。",
+      "expected_output": "A clean, copy-pasteable Chinese paragraph calibrated strictly to the supplied resistivity drop, with parenthesized SI unit formatting, direct syntax, concrete ending, and no missing-data checklist.",
+      "assertions": [
+        "Removes defensive padding ('需要强调的是', '严格来说', '这并不意味着', '这并不代表', '并不是……而是……') and the generic closing disclaimer ('未来当然仍需……').",
+        "Calibrates '证明了系统发生了超导转变' to match the supplied resistivity drop without inventing unprovided zero-resistance or magnetic-suppression data.",
+        "Replaces '显著下降' with '明显下降' (no statistical test supplied) and removes unsupported praise ('较强的鲁棒性', '重要意义') and empty '进行了……实验' phrasing.",
+        "Formats the transition temperature with parenthesized uncertainty before the shared unit, e.g. T_c = (1.8 ± 0.1) K, italic variable, upright unit.",
+        "Contains no inline [TBD] placeholders and appends no missing-information ('待确认' / 'Author queries') checklist."
+      ]
+    },
+    {
+      "id": 2,
+      "name": "en-equation-exposition-and-formula-alert",
+      "prompt": "Revise this short paragraph from a statistical physics theory draft for a Physical Review Letters style manuscript. Keep it tight:\n\nConsider the damped harmonic oscillator in thermal equilibrium, where the susceptibility is $\\chi(\\omega) = 1/(\\omega_0^2 - \\omega^2 + i\\gamma\\omega)$ with natural frequency $\\omega_0$ and damping rate $\\gamma > 0$. Obviously, for small damping this is sharply peaked around the resonance frequency, and in the low-frequency limit it simply becomes $\\chi(\\omega) \\simeq 1/\\omega_0^2$. It is worth noting that the imaginary part governs dissipation in the fluctuation-dissipation theorem. Of course, this simple textbook formula does not capture nonlinear effects at strong driving. Also, we see that $\\operatorname{Im}\\chi(\\omega) > 0$ for $\\omega > 0$, which demonstrates consistency with causality.",
+      "expected_output": "A tight PRL-style paragraph that preserves the author's supplied formula verbatim in the prose while flagging the sign mismatch (+i gamma omega gives Im chi < 0 for omega > 0, gamma > 0) in a brief note at delivery.",
+      "assertions": [
+        "Cuts filler ('Obviously', 'simply', 'It is worth noting', 'Also') and replaces the defensive nonlinear-driving disclaimer by scoping chi(omega) as the linear susceptibility.",
+        "Grounds 'small damping' (gamma << omega_0) and 'low-frequency limit' (omega -> 0), and calibrates 'demonstrates consistency with causality' to 'is consistent with causality'.",
+        "Preserves the author's supplied denominator (omega_0^2 - omega^2 + i gamma omega) unchanged inside the manuscript prose.",
+        "Alerts the author at delivery that +i gamma omega yields Im chi(omega) < 0 for omega > 0 and gamma > 0, conflicting with Im chi(omega) > 0, so they can check the sign/Fourier convention.",
+        "Appends no missing-information checklist."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "en-local-edit-restraint",
+      "prompt": "Just polish the phrasing of the second sentence in this paragraph—leave the rest untouched:\n\nThe numerical simulations employ a cubic lattice of size $L = 64$ with periodic boundary conditions. It is crucial to perform a systematic finite-size scaling analysis in order to make sure that the extracted critical exponent is not merely an artifact of the small system size used in the calculations. We find $\\nu = 0.630 \\pm 0.004$ after averaging over 500 independent disorder realizations.",
+      "expected_output": "The exact three-sentence paragraph with sentences 1 and 3 untouched, sentence 2 tightened, and no unrequested checklist.",
+      "assertions": [
+        "Preserves the first and third sentences verbatim.",
+        "Tightens the second sentence cleanly while preserving its meaning.",
+        "Does not append a missing-information checklist or rewrite unrequested parts."
+      ]
+    },
+    {
+      "id": 4,
+      "name": "en-figure-caption-supplied-facts",
+      "prompt": "Write a concise, publication-ready figure caption from these notes for a computational condensed-matter paper:\n- Fig. 3: DMRG results for 1D spin-1/2 Heisenberg chain\n- panel (a): entanglement entropy S vs subsystem size l, open boundary conditions, L = 100, bond dimension m = 200 (blue circles) and m = 400 (red triangles), dashed line is CFT fit\n- panel (b): energy error relative to exact Bethe ansatz vs bond dimension m",
+      "expected_output": "A clean, connected figure caption reporting strictly the supplied facts without invented settings, placeholders, or external checklists.",
+      "assertions": [
+        "States the system, panel order, L = 100 and open boundary conditions in (a), m = 200/400 encodings, CFT fit, and Bethe-ansatz comparison in (b).",
+        "Invents no unprovided settings (does not guess L = 100, open boundary conditions, or marker colors for panel (b)).",
+        "Contains no inline [TBD] or bracketed placeholders and appends no missing-information ('Author queries') checklist."
+      ]
+    },
+    {
+      "id": 5,
+      "name": "en-full-manuscript-de-ai-and-formula-alert",
+      "prompt": "Draft a complete Letter-style short manuscript (~800–1,000 words: Title, Abstract, Introduction, Methods, Results, Discussion, Conclusion, and Figure 1 Caption) strictly from the research notes below:\n\n- System: 2D classical six-state (q = 6) clock model on a periodic square lattice of N = L^2 sites, H = -J \\sum_{\\langle i,j \\rangle} \\cos(\\theta_i - \\theta_j), \\theta_i = 2\\pi n_i / 6, n_i \\in \\{0,\\dots,5\\}, k_B = 1.\n- Background: Unlike the 2D Ising (q = 2) and three-state Potts (q = 3) models, which have a single order-disorder transition, José et al. (1977) showed that sixfold anisotropy admits an intermediate Berezinskii-Kosterlitz-Thouless (BKT)-like critical phase between a lower Z_6 symmetry-breaking transition T_1 and an upper vortex-unbinding transition T_2, with correlation exponents \\eta(T_1) = 1/9 and \\eta(T_2) = 1/4. Finite-size broadening on small lattices can blur the lower transition against the non-critical specific-heat hump near T/J \\approx 1.0 above T_2.\n- Method: Hybrid Monte Carlo combining Wolff cluster updates (Wolff, 1989) and local Metropolis sweeps for L = 32, 64, 128, 256 across both transitions. Observables: helicity modulus \\Upsilon, sixfold order parameter m_6 = \\langle | \\frac{1}{N} \\sum_j e^{i 6 \\theta_j} | \\rangle, its susceptibility \\chi_6, Binder-like ratio U_6, spin correlation function G(r), and specific heat C_v.\n- Results: Intersections of \\Upsilon(T) with the universal jump \\Upsilon(T_2) = 2 T_2 / \\pi extrapolate to T_2/J = 0.90 \\pm 0.01. Near T_1, the peak of \\chi_6 shifts slightly with L; U_6 crossings and power-law decay of m_6 give T_1/J = 0.70 \\pm 0.02. Between T_1 and T_2, power-law fits to G(r) at L = 128, 256 give \\eta(T) rising from \\approx 1/9 near T_1 to \\approx 1/4 near T_2, with \\eta = 0.18 \\pm 0.01 at T/J = 0.80 (L = 256). In C_v, a broad shoulder at T/J = 0.70 for L = 32, 64 separates more sharply from the non-critical peak near T/J \\approx 1.0 at L = 128, 256.\n- Fig. 1: (a) \\Upsilon vs T/J for L = 32, 64, 128, 256 with dashed line 2T/\\pi; (b) fitted \\eta(T) vs T/J for L = 128, 256 with horizontal dashed lines at 1/9 and 1/4.",
+      "expected_output": "A cohesive, human-sounding PRL/PRE-style manuscript free of cross-section echoing, AI mannerisms, placeholders, and missing-data checklists, preserving the m_6 formula in Methods while alerting the author at delivery that exp(i 6 theta_j) = 1 identically.",
+      "assertions": [
+        "Includes Title, Abstract, Introduction, Methods, Results, Discussion, Conclusion, and Figure 1 Caption using only supplied facts and citations, with zero [TBD] placeholders and zero missing-information checklists.",
+        "Avoids cross-section echoing: Results reports the full numerical values once; Discussion interprets the C_v overlap and finite-size drift in T_1 without re-listing all numbers; Conclusion ends concisely on the concrete open larger-lattice test.",
+        "Avoids AI mannerisms ('illustrates how', 'remains elusive', 'bridge this gap', forced three-verb roadmap, 'Together with..., these observables point to...', and elevated synonym rotation like display/exhibit/probe/admit/host/enclose).",
+        "Preserves the supplied formula m_6 = <| (1/N) sum_j exp(i 6 theta_j) |> unchanged in Methods, and notes at delivery that for theta_j = 2 pi n_j / 6 it evaluates identically to 1 so the author can verify the formula."
+      ]
+    }
+  ]
+}
