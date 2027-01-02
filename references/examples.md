@@ -9,7 +9,7 @@
 | High energy / gravity | [7. Tidal Love coefficients](#7-gravity-theory) | [8. Waveform comparison](#8-gravity-computation) | [9. Collider entanglement](#9-high-energy-experiment) |
 
 Argument, prose, and restraint cases:
-- [10. Chinese transport discussion and natural syntax](#10-chinese-transport-discussion-and-natural-syntax)
+- [10. Chinese magnetic discussion and natural syntax](#10-chinese-magnetic-discussion-and-natural-syntax)
 - [11. Introduction framing without stock phrases or backtracking](#11-introduction-framing-without-stock-phrases-or-backtracking)
 - [12. Abstract, Discussion, and Conclusion without cross-section echoing](#12-abstract-discussion-and-conclusion-without-cross-section-echoing)
 - [13. Preserving discriminative reasoning and prior expectation](#13-preserving-discriminative-reasoning-and-prior-expectation)
@@ -130,17 +130,17 @@ Report tested numerical variations as variations rather than formal standard dev
 
 A separability witness does not test a Bell inequality; preserve the tested hypothesis, phase-space selection, reconstruction-level threshold, and statistical significance.
 
-## 10. Chinese transport discussion and natural syntax
+## 10. Chinese magnetic discussion and natural syntax
 
 **Illustrative draft**
 
-> 需要强调的是，在低温磁阻测量中，我们观察到了电阻率的显著下降，这证明了系统发生了超导转变。严格来说，这并不是简单的金属行为，而是与关联电子态密切相关的现象。当然，这并不意味着我们已经完全理解了其中的微观配对机制，这并不代表排除了所有竞争序的可能性。拟合得到的转变温度 $T_c = 1.8\text{ K} \pm 0.1\text{ K}$，并且三次降温测量展示了较强的鲁棒性，得到的 $T_c$ 相同。未来当然仍需进一步研究来全面阐明这一复杂系统的物理本质。
+> 需要强调的是，在零场冷却磁化率测量中，我们观察到了磁化率斜率的显著拐折，这证明了系统发生了长程反铁磁相变。严格来说，这并不是简单的顺磁居里行为，而是与层间交换耦合密切相关的现象。当然，这并不意味着我们已经完全理解了其中的微观自旋构型，这并不代表排除了自旋玻璃态的可能性。拟合得到的特征温度 $T_{\mathrm{N}} = 42.5\text{ K} \pm 0.3\text{ K}$，并且三次升温测量展示了较强的鲁棒性，得到的 $T_{\mathrm{N}}$ 一致。未来当然仍需进一步研究来全面阐明这一复杂系统的物理本质。
 
 **Revision**
 
-> 我们在低温磁阻测量中观察到电阻率明显下降，与超导转变一致；拟合得到转变温度 $T_c = (1.8 \pm 0.1)\text{ K}$，三次降温测得的 $T_c$ 相同。这一输运行为偏离简单金属，可能与体系中的关联电子态有关，但仅凭现有输运结果尚不能确定微观配对机制，也不能排除竞争序的参与。
+> 我们在零场冷却磁化率测量中观察到磁化率斜率明显拐折，与反铁磁转变一致；拟合得到特征温度 $T_{\mathrm{N}} = 42.5\text{ K} \pm 0.3\text{ K}$，三次升温测得的 $T_{\mathrm{N}}$ 一致。这一行为偏离简单顺磁居里关系，可能与层间交换耦合有关，但仅凭现有磁化率结果尚不能确定微观自旋构型，也不能排除自旋玻璃态的参与。
 
-Drop defensive openers and repeated denials (`需要强调的是`, `严格来说`, `当然，这并不意味着`, `这并不代表`), vague labels (`较强的鲁棒性`), heavy translation-ese (`呈现与……相符的特征`), and generic future-work endings. Calibrate `证明` to the supplied transport evidence, use `明显` where no statistical test is given, keep concrete repeatability facts when supplied (`三次降温测得的 T_c 相同`), and format `(1.8 ± 0.1) K` with parentheses.
+Drop defensive openers and repeated denials (`需要强调的是`, `严格来说`, `当然，这并不意味着`, `这并不代表`), vague labels (`较强的鲁棒性`), heavy translation-ese (`呈现与……相符的特征`), and generic future-work endings. Calibrate `证明` to the supplied susceptibility evidence, use `明显` where no statistical test is given, keep concrete repeatability facts only when supplied (`三次升温测得的 T_N 一致`), and preserve the manuscript's unambiguous uncertainty notation with italic quantity symbols and upright units.
 
 ## 11. Introduction framing without stock phrases or backtracking
 
@@ -164,9 +164,9 @@ Drop defensive openers and repeated denials (`需要强调的是`, `严格来说
 
 **Revision**
 
-> Point defects and natural $^{29}\mathrm{Si}$/$^{30}\mathrm{Si}$ isotopes scatter high-frequency phonons near silicon's cryogenic conductivity peak. Comparing matched rod diameters that hold boundary scattering fixed, we show that 99.99% $^{28}\mathrm{Si}$ enrichment raises the 25 K conductivity peak sixfold while leaving the $T^3$ regime below 6 K unchanged, which isolates intrinsic three-phonon scattering across the crossover.
+> Point defects and natural $^{29}\mathrm{Si}$/$^{30}\mathrm{Si}$ isotopes scatter high-frequency phonons near silicon's cryogenic conductivity peak. Comparing matched rod diameters designed to hold boundary scattering fixed and isolate intrinsic three-phonon processes, we show that 99.99% $^{28}\mathrm{Si}$ enrichment raises the 25 K conductivity peak sixfold while leaving the $T^3$ regime below 6 K unchanged.
 
-Once the setup makes the finding intelligible, state it and move forward rather than backtracking to “Our study was motivated by…”.
+Once the setup makes the finding intelligible, state it and move forward rather than backtracking to “Our study was motivated by…”, while keeping an experimental design aim distinct from an independently proven mechanism.
 
 ## 12. Abstract, Discussion, and Conclusion without cross-section echoing
 
@@ -182,7 +182,7 @@ Once the setup makes the finding intelligible, state it and move forward rather 
 
 **Revision**
 
-> **Discussion:** The $C_v$ evolution explains why small-lattice calorimetry can miss the lower transition: for $L \le 64$, the shoulder near $T_1$ merges into the tail of the non-critical peak above $T_2$, whereas both features separate clearly by $L = 128$. Because the $\chi_6$ peak still drifts with size, the remaining uncertainty in $T_1$ is dominated by finite-size corrections rather than the crossing estimate of $T_2$.
+> **Discussion:** The $C_v$ evolution explains why small-lattice calorimetry can miss the lower transition: for $L \le 64$, the shoulder near $T_1$ merges into the tail of the non-critical peak above $T_2$, whereas both features separate clearly by $L = 128$. Because the $\chi_6$ peak still drifts with size up to $L = 256$, residual finite-size effects remain more pronounced near $T_1$ than at the $\Upsilon$ crossing used to locate $T_2$.
 >
 > **Conclusion:** Over the simulated sizes, the 2D six-state clock model shows two transitions separated by a critical phase whose correlation exponent matches the BKT-like boundaries. Larger-lattice scaling of $\chi_6$, $U_6$, and the order parameter would tighten the thermodynamic-limit estimate of $T_1$.
 
@@ -190,7 +190,7 @@ Discussion interprets mechanisms and uncertainties instead of re-listing Results
 
 ## 13. Preserving discriminative reasoning and prior expectation
 
-**Illustrative inputs:** Tunneling conductance was measured on $c$-axis and $ab$-plane superconducting junctions from $0.3$ to $4.2\text{ K}$. At $4.2\text{ K}$ alone, thermal broadening and gap anisotropy both round the coherence peaks. Results later report $\Delta_{ab} = (2.10 \pm 0.05)\text{ meV}$ and $\Delta_c = (1.35 \pm 0.06)\text{ meV}$.
+**Illustrative inputs:** Tunneling conductance was measured on $c$-axis and $ab$-plane superconducting junctions from $0.3$ to $4.2\text{ K}$. At $4.2\text{ K}$ alone, thermal broadening and gap anisotropy both round the coherence peaks. Results later report $\Delta_{ab} = 2.10 \pm 0.05\text{ meV}$ and $\Delta_c = 1.35 \pm 0.06\text{ meV}$.
 
 **Author's draft (setup and motivation)**
 
@@ -220,11 +220,11 @@ Retain the ambiguity premise that explains why a single-temperature test is insu
 
 **Revision:** Below 10 K the phonon mean free path approaches the sample diameter, where boundary roughness sets its upper limit; removing point-defect scattering by isotope substitution therefore makes little difference at low enough temperature, and the two crystals converge.
 
-### Using the indicative for data without inventing mechanisms
+### Using the indicative for data without upgrading fits to laws
 
-**Illustrative draft:** Point defects can scatter high-frequency phonons, and the resulting thermal resistance can lower the conductivity peak. Above 150 K the data can be fitted by $\kappa \propto T^{-1}$.
+**Illustrative draft:** In our crystals, increasing the point-defect density can lower the thermal-conductivity peak, and above 150 K the data can be fitted by $\kappa \propto T^{-1}$.
 
-**Revision:** Point defects scatter high-frequency phonons and lower the conductivity peak; above 150 K the data follow $\kappa \propto T^{-1}$. *(Remove unnecessary hedges without upgrading an empirical $T^{-1}$ fit into an unsupplied microscopic claim such as Umklapp dominance.)*
+**Revision:** In our crystals, increasing the point-defect density lowers the thermal-conductivity peak, and above 150 K the data are well fitted by $\kappa \propto T^{-1}$. *(Drop unnecessary hedges on observed trends, while keeping an empirical $T^{-1}$ fit distinct from an established physical law or an unsupplied Umklapp claim.)*
 
 ### Replacing tacked-on participles without over-specifying range
 

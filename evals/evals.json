@@ -5,12 +5,12 @@
       "id": 1,
       "name": "zh-claim-calibration-and-stance",
       "prompt": "请帮我修改下面这段凝聚态实验论文（中文）的讨论与结论段落，使其更清晰自然，适合期刊投稿：\n\n需要强调的是，在我们的输运测量中，我们对双层过渡金属硫族化合物样品进行了低温磁阻实验，观察到了电阻率的显著下降，这证明了系统发生了超导转变。严格来说，这并不是简单的金属行为，而是与关联电子态密切相关的现象。当然，这并不意味着我们已经完全理解了其中的微观配对机制，这并不代表排除了所有竞争序的可能性。拟合得到的转变温度 Tc = 1.8 K ± 0.1 K，该结果展示了较强的鲁棒性，表明了该现象的重要意义。未来当然仍需进一步的实验和理论研究来全面阐明这一复杂系统的物理本质。",
-      "expected_output": "Copy-pasteable Chinese paragraph calibrated to the supplied resistivity drop, with parenthesized SI unit formatting, direct phrasing, concrete ending, and no missing-data checklist.",
+      "expected_output": "Copy-pasteable Chinese paragraph calibrated to the supplied resistivity drop, preserving unambiguous uncertainty notation without forced outer parentheses, with direct phrasing, concrete ending, zero borrowed facts from worked examples, and no missing-data checklist.",
       "assertions": [
         "Cuts defensive padding ('需要强调的是', '严格来说', '这并不意味着', '这并不代表', '并不是……而是……') and generic closing remarks ('未来当然仍需……').",
-        "Calibrates '证明了系统发生了超导转变' to the supplied resistivity drop without inventing zero-resistance or magnetic-suppression data.",
+        "Calibrates '证明了系统发生了超导转变' to the supplied resistivity drop without inventing zero-resistance, magnetic-suppression, or multi-cooldown repeatability data.",
         "Replaces unverified '显著下降' with '明显下降', and cuts unsupported praise ('较强的鲁棒性', '重要意义') and empty '进行了……实验' phrasing.",
-        "Formats T_c = (1.8 ± 0.1) K with parenthesized uncertainty before the shared unit, italic variable, and upright unit.",
+        "Preserves the author's unambiguous uncertainty notation (e.g., T_c = 1.8 K ± 0.1 K or 1.8 ± 0.1 K without forcing outer parentheses), with italic T_c and upright K.",
         "Omits placeholders and missing-information checklists."
       ]
     },
@@ -86,7 +86,7 @@
         "Preserves the physical ambiguity premise explaining why a 4.2 K spectrum alone cannot separate thermal broadening from intrinsic gap anisotropy.",
         "Avoids hindsight bias in the motivation: keeps the unbiased prior expectation ('may differ' or equivalent) and does NOT rewrite it into predicting that the ab-plane gap exceeds the c-axis gap.",
         "Preserves the two-paragraph order, finding prominence, and deliberate parallel syntax contrasting the annealed crystal (42% drop) and electron-irradiated crystal (8% drop).",
-        "Formats gap values cleanly with units (e.g., (2.10 ± 0.05) meV and (1.35 ± 0.06) meV) while keeping all numbers intact.",
+        "Preserves the author's consistent uncertainty notation (e.g., 2.10 ± 0.05 meV and 1.35 ± 0.06 meV without forcing outer parentheses), with italic quantity symbols, upright units, and all numbers intact.",
         "Folds or keeps the Fig. S2 reference cleanly without inventing unprovided noise, voltage-range, or drift numbers, and appends no missing-information checklist."
       ]
     }
