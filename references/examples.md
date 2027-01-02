@@ -238,6 +238,14 @@ Retain the ambiguity premise that explains why a single-temperature test is insu
 
 **Revision:** We calibrated the thermometer before each temperature sweep (raw calibration curves in Fig. S3). *(State a quantitative takeaway only when the supplied notes contain it; never invent numbers to flesh out a pointer.)*
 
+### Giving decisive evidence more weight than routine checks
+
+**Illustrative inputs:** Single-crystal specific heat shows a bulk superconducting jump at $T_c = 4.10\text{ K}$ (suppressed at $9\text{ T}$) with $\Delta C/(\gamma T_c) = 2.45 \pm 0.08$, well above the weak-coupling BCS value $1.43$ (consistent with strong coupling). Sweep-rate checks ($0.05$ vs. $0.20\text{ K/min}$) shift $T_c$ by $< 8\text{ mK}$ (Fig. S1), and spline vs. polynomial addenda baselines shift $\Delta C/(\gamma T_c)$ by $0.03$ (Table S1).
+
+**Illustrative draft (flat narrative weight):** Specific-heat measurements reveal a bulk transition at $T_c = 4.10\text{ K}$ with $\Delta C/(\gamma T_c) = 2.45 \pm 0.08$, exceeding the weak-coupling BCS value of $1.43$, and a $9\text{ T}$ field suppresses the anomaly. To check for thermal hysteresis, we compared warming and cooling sweeps at $0.05$ and $0.20\text{ K/min}$. Across these runs, the transition midpoint shifted by less than $8\text{ mK}$ (Fig. S1). We also tested the sensitivity of the jump height to the addenda baseline. Replacing the cubic-spline baseline with a fifth-order polynomial changed $\Delta C/(\gamma T_c)$ by $0.03$ (Table S1).
+
+**Revision (weighted by importance):** Specific-heat measurements show a sharp bulk jump at $T_c = 4.10\text{ K}$ that disappears at $9\text{ T}$, with $\Delta C/(\gamma T_c) = 2.45 \pm 0.08$—well above the weak-coupling BCS value of $1.43$ and consistent with strong-coupling superconductivity. Varying the sweep rate between $0.05$ and $0.20\text{ K/min}$ shifts $T_c$ by less than $8\text{ mK}$ (Fig. S1), and changing the addenda baseline shifts $\Delta C/(\gamma T_c)$ by $0.03$ (Table S1), small compared with the departure from weak coupling. *(Develop the finding that drives the physical interpretation, and compress routine robustness checks into subordinate support without dropping consequential bounds.)*
+
 ## 15. When not to rewrite (No revision needed)
 
 ### Deliberate parallel syntax for physical contrast

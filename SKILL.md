@@ -57,6 +57,8 @@ Adapt the structure to the genre: theory moves from model to derivation, limits,
 
 Make each point once, in full, where it belongs. The abstract and the conclusion may both mention the headline result but should not share wording, and the conclusion says what follows from it. Discussion refers back to a result and adds interpretation instead of restating it, and a caveat that governs a claim is stated once beside that claim. When the supplied notes are thin, the right answer is a shorter section, not the same content repeated in new words.
 
+Give the evidence unequal narrative weight. Spend the most space on the observation or comparison that changes the physical interpretation, and compress routine confirmations, secondary parameter regimes, and sensitivity checks into brief clauses—or let a figure carry straightforward trends without narrating every point—while keeping consequential scope bounds intact. A reader should be able to tell which result surprised the authors, which comparison settled the question, and which checks bound the conclusion. In a pure language edit, keep the author's chosen weighting unless asked to restructure.
+
 ## 5. Develop connected paragraphs and sentences
 
 ### Give information an identifiable role
@@ -110,7 +112,7 @@ Write the caption as connected prose that matches the labels and encodings suppl
 
 Review silently, from structure to detail:
 
-1. **Argument:** question, answer, contribution, and scope agree with the supplied evidence, and every inference rests on supplied data or a stated assumption.
+1. **Argument:** question, answer, contribution, and scope agree with the supplied evidence, every inference rests on supplied data or a stated assumption, and narrative space follows scientific importance rather than giving every check equal weight.
 2. **Continuity:** paragraph openings form a sequence, adjacent sentences connect, and new terms have a role.
 3. **Voice:** read paragraph openings and endings in sequence. Rewrite repetitive opener templates or forward-pointing endings when they flatten the prose, while preserving deliberate parallel syntax that sharpens a physical comparison and purposeful questions that mark a real turn in the argument. Look for stacks of hedges, tacked-on participles, and the same point made in more than one section under different wording; never rewrite solely because a form crosses a numerical count.
 4. **Consistency:** numbers, notation, terms, citations, figure labels, and cross-references agree across text, captions, and languages. Preserve the manuscript's consistent, unambiguous uncertainty notation unless the author or venue specifies a change, keeping quantity symbols italic, unit symbols upright, and the meaning and precision of reported uncertainties intact (never infer their statistical definition from `±` alone).
