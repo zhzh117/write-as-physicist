@@ -10,7 +10,7 @@ An agent skill for planning, drafting, and revising physics papers, theses, abst
 - **Edit faithfully.** Work strictly from supplied material—preserving quantities, units, signs, equations, citations, and the author's useful voice, while flagging suspected formula errors at delivery without altering the manuscript math.
 - **Write directly from the first draft.** Cut inflated language, AI mannerisms, repetitive hedging, defensive disclaimers, and generic closing remarks.
 
-Full instructions are in [SKILL.md](SKILL.md). [Twelve worked examples](references/examples.md) span condensed matter, statistical physics, and high-energy/gravitational research (theory, computation, and experiment), plus Chinese calibration and full-draft de-AI cases.
+Full instructions are in [SKILL.md](SKILL.md). [Fifteen worked examples](references/examples.md) span condensed matter, statistical physics, and high-energy/gravitational research, alongside cases on Chinese syntax, reasoning protection, natural prose flow, and when not to rewrite.
 
 ## Installation
 
@@ -54,9 +54,9 @@ Representative tasks include distinguishing finite-size data from extrapolated l
 | File | Purpose |
 | --- | --- |
 | [SKILL.md](SKILL.md) | Core workflow and writing instructions. |
-| [references/examples.md](references/examples.md) | Twelve worked examples across physics fields, full-draft sections, and Chinese prose. |
+| [references/examples.md](references/examples.md) | Fifteen worked examples covering physics fields, reasoning protection, prose flow, Chinese syntax, and editing restraint. |
 | [references/sources.md](references/sources.md) | Writing guides, primary physics sources, and editorial decisions. |
-| [evals/](evals/) | Five-case regression suite and latest verification results. |
+| [evals/](evals/) | Seven-case regression suite, including naturalness and reasoning-preservation checks, and latest results. |
 | [agents/openai.yaml](agents/openai.yaml) | OpenAI host display and invocation metadata. |
 | [assets/icon.svg](assets/icon.svg) | Skill icon. |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Issue and pull-request guidelines. |

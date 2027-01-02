@@ -88,7 +88,7 @@ These projects informed checks on defensive caveats and formulaic AI prose; styl
 
 ## Physics background for the examples
 
-Cases 1–9 and 11–12 draw physical context from the primary sources below; Case 10 is a synthetic Chinese passage, and the transport display, trajectory settings, iPEPS benchmarks, waveform phase shifts, and clock-model numbers are illustrative teaching inputs.
+Cases 1–9 and 11–12 draw physical context from the primary sources below; Cases 10 and 13–15 are synthetic teaching passages, and the transport display, trajectory settings, iPEPS benchmarks, waveform phase shifts, and clock-model numbers are illustrative teaching inputs.
 
 | Case | Primary source | Relevant content |
 | --- | --- | --- |

@@ -1,115 +1,121 @@
 ---
 name: write-as-physicist
-description: Plan, draft, and revise physics papers, theses, abstracts, figure captions, and technical explanations in clear English or Chinese. Use for scientific editing, claim calibration, equation and figure exposition, coherent structure, and cutting jargon, AI mannerisms, defensive hedging, and closing disclaimers.
+description: Plan, draft, and revise physics papers, theses, abstracts, figure captions, and technical explanations in clear English or Chinese. Use for scientific editing, claim calibration, equation and figure exposition, coherent structure, and prose that reads as written by a working physicist rather than a language model.
 ---
 
 # Write As Physicist
 
-Make the physical question, evidence, and result easy to follow across experimental, theoretical, and computational physics. Scale the workflow to the request: keep local edits local, and draw examples from varied fields when explaining general principles.
+Preserve the author's physics, not just the author's facts. Scientific accuracy and physical reasoning take precedence over stylistic rules: retain the expectation, ambiguity, or comparison that makes an experiment or calculation decisive, along with the boundary between what was observed and what was inferred. Apply this workflow at the scale of the request across experimental, theoretical, and computational physics. Treat stylistic patterns in this skill as diagnostics—reasons to reread, never automatic triggers to rewrite when a form serves clarity, emphasis, or the author's voice.
 
 ## 1. Establish the task and scientific basis
 
-Identify the deliverable, audience, language, length, and supplied venue conventions. Preserve the author's useful voice. Match context to the reader: retain definitions in follow-ups; introduce needed objects, methods, and motivations in standalone text.
+Identify the deliverable, audience, language, length, and any venue conventions supplied. Match the editing depth to the request: in a proofreading or language edit, keep paragraph order, claim placement, and the relative prominence of findings intact; in a structural or scientific revision, reorganize material only when it clarifies the argument, and note at delivery any change that alters claim strength, scope, or emphasis. Keep the author's voice and habits, such as "we," preferred terms, and sentence length, when they are clear. In a follow-up, keep established definitions; in standalone text, introduce the objects, methods, and motivation the reader needs.
 
-Work strictly from the supplied data, equations, figures, and references, treating them as complete. Calibrate claims to what is given—do not invent facts, insert placeholders, or append missing-information checklists. Preserve quantities, units, signs, uncertainties, assumptions, citations, and the measurement–interpretation boundary.
+Work only from the supplied data, equations, figures, and references, and treat them as complete. Do not invent facts or citations, leave placeholders, or append lists of what is missing. If a sentence would need a result that was not supplied, write the sentence so that it does not depend on it instead of hinting at the gap. The same holds for explanations: a natural voice is no reason to add reasons, so if the notes give no mechanism, report the observation and stop. Reasonable inference is part of scientific writing, though. You may draw a conclusion that follows directly from the supplied results and their stated conditions (for example, that a quantity lying between two limits is consistent with an intermediate regime), and you should word it at the strength the evidence allows. What you may not add is new physics: an unsupplied mechanism, a result, a citation, or the exclusion of an alternative that the notes never tested. Preserve quantities, units, signs, uncertainties, assumptions, and citations, and keep the line between measurement and interpretation. Keep the digits the author gave; a value you derive should carry the precision of its inputs.
 
-For venue-specific drafts, adopt useful structure, information order, voice, and caption conventions from supplied guidelines or model papers while keeping the work's content; verify consequential venue rules.
+When representative papers or venue guidelines are supplied, study how they build the physical argument—how they motivate a decisive comparison, introduce a second method, or rule out a simpler explanation—and borrow those argumentative functions alongside venue conventions without imposing a single narrative template across theory, computation, and experiment.
 
 ## 2. Map the evidence to the claims
 
-Identify the question, main result, and supporting evidence before writing. Distinguish observations, fits, calculations, inferences, and proposals with accurate verbs (calculations predict within models; measurements resolve features within instrument limits; interpretations link evidence to explanations), and state whose result or interpretation is reported.
+Before writing, identify the question, the main result, and the evidence linking them. Use verbs that match the relationship: calculations predict within a model, measurements resolve features within instrument limits, and interpretations connect evidence to explanations. Say whose result is being reported.
 
 | Aspect | What to establish before writing the claim |
 | --- | --- |
 | Range | Temperatures, fields, energies, times, or system sizes covered. |
 | Model | Assumptions and consequential approximations. |
-| Measurement | Instrument capabilities and sensitivity supporting an observation, exclusion, or bound; distinguish unresolved from absent features. |
-| Inference | Explanations supported or distinguished, including consequential competing interpretations. |
-| Uncertainty | What varies, what is conditioned on, and how reported intervals, errors, or sensitivity are defined. |
+| Measurement | Sensitivity behind an observation, exclusion, or bound; an unresolved feature is not an absent one. |
+| Inference | Explanations the evidence supports or distinguishes, including real competitors. |
+| Uncertainty | What varies, what is held fixed, and how intervals or errors are defined. |
 
-Separate measurement uncertainty from mechanistic uncertainty. Include relevant contradictory data and informative null results. Preserve claim strength unless the supplied evidence requires calibration (“suggests” vs. “demonstrates”), especially on causality, universality, novelty, statistical significance, and mechanism.
+Keep uncertainty about a measured value separate from uncertainty about its mechanism, and include contradictory data and informative null results. Keep the claim strength the evidence supports: do not upgrade "suggests" to "demonstrates," and do not downgrade a measured result to "may" either. Do not turn an observed outcome retrospectively into a prior expectation: preserve what was anticipated before measurement versus what was found or inferred afterwards, checking sign, direction, ordering, and causal arrow against the source. Adding "may" does not justify slipping a measured direction into the motivation.
 
 ## 3. Adopt the writing stance before drafting
 
-Apply this stance from planning and first-draft generation, including explanations and replies. Open with what the genre and reader need—the question, context, finding, or requested action—state the contribution and its extent directly, and let the evidence establish quality.
+Apply this stance from the first draft, including explanations and replies, and not only at review. Open with what the reader needs: the question, the context, the finding, or the requested action. Let the evidence carry the claim that the work is good. In an introduction, state the main finding or contribution once the reader has enough context to grasp its significance: introduce it early when a surprising observation or physical proposal drives the paper, or after a brief conceptual distinction when the claim cannot be stated clearly without it. Do not leave the reader wading through unanchored background, avoid backtracking after stating the result, and preserve an existing introduction structure when it already guides the reader cleanly.
 
-Cut **defensive padding**: assurances, denials, or caveats that add no information on evidence, scope, reasoning, or task. Place consequential conditions beside the claim, state each distinct uncertainty once, and report established observations directly even when their mechanism remains open.
+Defensive padding is any assurance, denial, or caveat that tells the reader nothing about evidence, scope, or reasoning. Put each consequential condition next to the claim it limits, state each uncertainty once, and report established observations plainly even when their mechanism is open. Use a contrast or negation when it settles a live scientific question, and skip reflexive "not X but Y," "X does not mean Y," stacked "only/merely/just," and their Chinese counterparts (“需要强调的是”, “严格来说”, “这并不意味着”, “并不是……而是……”, “当然，仍需……”). Keep real exclusions, detection limits, and failed predictions.
 
-Use contrasts or negatives only to resolve live scientific issues. Avoid openings about what the text will not do, routine “not X but Y” framing, unsolicited “X does not mean Y” follow-ups, repeated diminishing “only”/“merely”/“just,” and Chinese equivalents (“需要强调的是”, “严格来说”, “这并不意味着”, “X 不代表 Y”, “并不是……而是……”, “当然，仍需……”). Keep substantive exclusions, bounds, failed predictions, and real contrasts.
+Use the indicative for observations, definitions, and computed results. Reserve "can," "may," and "could" for genuine possibilities. A paragraph in which every verb is hedged sounds unsure of its own data.
 
-End on the supported answer, implication, or concrete open question (a null result or identifiability limit can be that answer), then stop—omit generic calls for caution and renewed disclaimers.
+End on the supported answer, its consequence, or one concrete open question that the next measurement or calculation would settle, then stop. A null result or an identifiability limit can be the answer.
 
 ## 4. Plan the document around the reader's question
 
-Outline substantial texts by argument dependency—introduce questions, observations, and definitions before using them. Give each paragraph one main job serving the research question.
+Outline a substantial text by dependency, so that each question, observation, and definition appears before it is used, and give each paragraph one job.
 
 | Section | What the reader should learn |
 | --- | --- |
-| Title | Specific phenomenon, system, question, or supported finding. |
-| Abstract | Problem, approach, main result, understanding gained, and essential conditions. |
-| Introduction | Established knowledge, unresolved issue, why it matters, and what this work tests. |
-| Methods | How evidence was produced and analyzed, including choices needed to assess or reproduce it. |
-| Results | Measurements or calculations, relevant comparisons, and quantitative evidence. |
-| Discussion | How evidence answers the question, how explanations compare, and which uncertainties affect inference. |
-| Conclusion | Supported answer and its concrete implication or remaining question. |
+| Title | The specific phenomenon, system, question, or finding. |
+| Abstract | Problem, approach, main result, and the conditions that matter. |
+| Introduction | What is known, what is unresolved, why it matters, and what this work does. |
+| Methods | How the evidence was produced and analyzed, with the choices needed to assess it. |
+| Results | What was measured or computed, the comparisons, and the numbers. |
+| Discussion | How the evidence answers the question, how explanations compare, and which uncertainties bear on the inference. |
+| Conclusion | The supported answer and its implication or remaining question. |
 
-Adapt to the genre (model → derivation → limits → predictions in theory; in-place interpretation in combined Results/Discussion; question- or evidence-led synthesis in reviews). Use predictive headings. Choose figures and tables for the comparison or inference they support and introduce them where needed. Finalize the abstract once the argument settles, keeping title, abstract, introduction, and conclusion aligned on contribution and scope. Explain method labels physically.
+Adapt the structure to the genre: theory moves from model to derivation, limits, and predictions; a combined Results and Discussion interprets each result where it appears; a review is organized around questions or disagreements. Write headings that say what follows, choose each figure for the comparison it supports, and finish the abstract after the argument settles, keeping title, abstract, introduction, and conclusion consistent about the contribution.
 
-**Avoid cross-section echoing.** Do not repeat sentences, scope caveats, or full numerical lists across sections. Report full numbers once in Results; use Discussion to interpret comparisons, mechanisms, and discrepancies without re-listing them; keep Conclusion to the takeaway and concrete open test. State each finite-size, model, or sample caveat once where it governs the claim.
+Make each point once, in full, where it belongs. The abstract and the conclusion may both mention the headline result but should not share wording, and the conclusion says what follows from it. Discussion refers back to a result and adds interpretation instead of restating it, and a caveat that governs a claim is stated once beside that claim. When the supplied notes are thin, the right answer is a shorter section, not the same content repeated in new words.
 
 ## 5. Develop connected paragraphs and sentences
 
 ### Give information an identifiable role
 
-Open paragraphs with their point or question, followed by evidence and reasoning. Every sentence should serve that role (context, definition, observation, comparison, inference, condition, or consequence); cut or move off-topic lines and merge duplicate paragraphs. Ground evaluations (“small,” “enhanced”) in an explicit trend, baseline, or criterion without forcing a conclusion on every datum. State each method's purpose; before a control result, state what it tests, varies, and holds fixed. Keep record inventories and implementation bookkeeping in Methods or data docs, defining internal identifiers needed for reproducibility.
+State the point of a paragraph early and then give the evidence and reasoning behind it. Before cutting or shortening a sentence that looks elementary, check whether it carries the physical reasoning that makes a test necessary—the prior expectation, the obstacle, the competing explanation, or why a simpler measurement would be ambiguous. A sentence explaining why a comparison is discriminating often matters more than procedural detail. Ground words such as "small" or "enhanced" in a comparison, and before a control's result, say what it tests, what changes, and what is held fixed.
+
+Vary how paragraphs begin and end when repetition flattens the prose, but preserve parallel syntax when it makes a physical comparison easier to see. Most paragraphs should stop when the point is made, so do not close a paragraph with a sentence that only announces the next one (“This raises the question of…”, “This comparison motivates our next test…”). Let "we" carry the actions that the authors performed ("we measured," "we find," "we compare"), and use the passive or a physical subject when the agent does not matter.
 
 ### Carry the reader from known information to new information
 
-Anchor sentences in established objects or findings while keeping the main subject and verb close. Retain fronted conditions that set needed scope. Pair “this” or “these” with a noun when reference could blur. Match connectors to established logic (“therefore” consequence, “however” real contrast, “for example” instance). Repair gaps using supplied premises or better order—never invent causal bridges. State transitions across systems, scales, models, frames, or observables, and reintroduce key context in standalone sections.
+Start a sentence from something the reader already has and end it on the new information, keeping the subject and verb close together. When one sentence follows from another, say how with "because," "so," "but," or "although." Use "therefore" only for a supported consequence, "however" only for a real contrast, and "for example" only for an instance. Fill a gap with premises that were supplied or by reordering, never with an invented causal link. When the argument changes system, scale, model, or observable, say how the new one connects to the old.
 
 ## 6. Make the language express the physics
 
 ### Keep terms precise and concepts stable
 
-Use established terms for needed distinctions, linking unfamiliar ones at first use to the physical object, quantity, or operation. Keep one name per quantity rather than varying synonyms. Distinguish a quantity from its proxy, estimator, fit component, or coordinate representation before switching labels. Introduce abbreviations only for repeated terms. Unpack noun chains and stacked modifiers into subject–verb statements showing what changes or compares; separate claims resting on different premises.
+Use the established term for a distinction the argument needs, and tie an unfamiliar one to the object, quantity, or operation it names when it first appears. Give each quantity one name and repeat it instead of rotating synonyms. Keep a quantity separate from its proxy, estimator, or fitted component until you have explained how they relate. Turn noun chains into clauses that say what changes or is compared.
 
 ### Control sentence load and grammatical meaning
 
-Prefer familiar words, precise verbs, and physical subjects (“a correlation length grows,” “a fit yields”). Choose active or passive voice for topic flow and clear agency, naming authorship where impersonal prose blurs this work, prior studies, and general knowledge. Split sentences that require rereading and vary rhythm naturally (length averages are diagnostics, not caps). Match tense, modality, articles, prepositions, and number to meaning—distinguishing completed observations from general laws and supported inferences from possibilities—and check antecedents, baselines, and modifier scope (“only”).
+Prefer familiar words, precise verbs, and a subject near its verb. Split a sentence the reader must reread, and join short ones that belong together, because a run of similar short sentences reads as mechanical as an overloaded one. Avoid closing a sentence with a tacked-on participle that comments on the main clause (“…, highlighting the role of disorder,” “…, confirming the agreement”). If the relation matters, make it a clause with "because" or "which," and if it does not, cut it. Match tense and modality to meaning, and check antecedents, baselines, and the scope of "only."
 
 ### Use direct language in the requested register
 
-Replace generic praise with the supporting result, magnitude, or comparison, and verify priority claims against supplied context or literature. Distinguish statistical significance, effect size, physical relevance, and practical importance: do not swap “significant”/“essential” for “important” automatically (in Chinese, reserve “显著” for statistical tests; use “明显” or a quantified change otherwise). Use conventional phrases for function, not academic tone. Cut sweeping textbook openers (“X illustrates how...”), three-verb roadmaps (“Here we test A, characterize B, and track C”), inflated transitions (“Crucially,” “Notably,” “Taken together,” “Overall,” “shed light on,” “bridge this gap,” “pave the way for”), synthetic wrap-ups (“Together with..., these observables point to...”), decorative metaphors, forced triads, repeated summaries, and fragmenting subheadings. Prefer plain verbs (“show,” “have,” “measure,” “separate”) over synonym rotation (“display,” “exhibit,” “showcase,” “probe,” “host,” “enclose”), and use “robust,” “interplay,” and “breakdown” only in their technical senses. Vary paragraph structure instead of repeating one template. Rebuild translations around physical relationships: in Chinese, prefer direct subjects and verbs over stacked modifiers, empty “进行了……测量/计算” forms, and unsupported labels (“表现出良好的鲁棒性”); in English, keep spelling, punctuation, and formatting consistent.
+Replace praise with the result, its size, or the comparison that supports it. Keep statistical significance, effect size, physical relevance, and importance apart, and in Chinese reserve “显著” for statistical tests, using “明显” or a number otherwise.
+
+Watch for three families of machine prose instead of memorizing words. The first is inflated framing: a sweeping opener, a stock "gap" sentence, a three-verb roadmap ("here we test A, characterize B, and track C"). The second is synthetic wrap-up, such as "taken together" or "these observables point to," which restates evidence without adding an inference. The third is elevated substitutes for plain verbs. Choose the verb for what happened (measure, fit, find, compute, observe, separate), and notice when one verb, including "show" and "reveal," carries a whole page. Fold a bare pointer to a figure or supplement into the sentence it supports rather than leaving a standalone "Figure S3 shows…" line.
+
+Chinese should read like a researcher's own summary: 我们 as the subject where the authors acted, concrete verbs (测得, 拟合得到, 观察到, 计算表明), and explicit links (因此, 但是, 由于). Avoid heavy nominalizations and stacked modifiers such as “呈现与……相符的特征”; “与……一致” says the same thing with less. Drop empty “进行了……测量/计算” constructions and unsupported labels such as “较强的鲁棒性.”
 
 ## 7. Integrate equations and figures into the argument
 
 ### Explain equations
 
-State what each equation expresses and why it enters. Define symbols at first use, keep notation stable, give units or dimensional conventions, and punctuate equations grammatically. Distinguish identities, definitions, approximations, phenomenological relations, and fits; state assumptions where they enter, explain physical meaning and limits at the reader's level, and refer to equations by what they establish or do. Check notation, dimensions, signs, normalization, and limits against supplied material: if a supplied formula appears inconsistent or erroneous, leave it unchanged in the manuscript and note at delivery which equation the author should verify.
+Say what each equation expresses and why it is needed, define symbols when they first appear, keep notation stable, give units or dimensional conventions, and punctuate equations as part of the sentence. Distinguish identities, definitions, approximations, phenomenological relations, and fits, and state assumptions where they enter. Explain the physical meaning and limits at the reader's level, and refer to an equation by what it establishes. Check notation, dimensions, signs, normalization, and limits against the supplied material, and test each definition by substituting the values its variables can take (for example, whether a discrete angle makes a phase factor constant). If a supplied formula looks inconsistent or wrong, leave it as written in the manuscript and, when you deliver, name the equation the author should verify.
 
 ### Make each figure and caption readable together
 
-Identify the system, map the panels, and explain what is plotted from the supplied components:
+Identify the system, map the panels, and say what is plotted, using the components that were supplied:
 
-1. **Subject or finding:** concise description or supported result, per venue style.
+1. **Subject or finding:** a short description or the supported result, per venue style.
 2. **Panel map:** panels in displayed order, distinguishing data, calculations, fits, references, and guides to the eye.
-3. **Reading key:** symbols, colors, line styles, abbreviations, axis/unit definitions, and inset sources.
+3. **Reading key:** symbols, colors, line styles, abbreviations, axis and unit definitions, and the source of insets.
 4. **Conditions:** samples, geometry, temperature, field, excitation, or parameters.
-5. **Processing and uncertainty:** normalization, offsets, background subtraction, smoothing, broadening, averaging, and error-bar or band definitions.
-6. **Provenance:** credits for reproduced/adapted material and data or method sources.
+5. **Processing and uncertainty:** normalization, offsets, background subtraction, smoothing, averaging, and what the error bars or bands mean.
+6. **Provenance:** credits for reproduced or adapted material and data sources.
 
-Write connected prose matching supplied labels and encodings; keep full procedures in Methods and retain essential claim conditions in standalone captions and abstracts. State supplied signal, coordinate, zero, and sign conventions for measurements (separating raw data from reconstructed displays), and model, key parameters, size, boundary conditions, and averaging for calculations. Specify what reported uncertainties represent (fit error, sample spread, or resolution) and give supplied denominators and independent units for counts or percentages, separating observed frequencies from model estimates.
+Write the caption as connected prose that matches the labels and encodings supplied, leave full procedures to Methods, and carry the conditions a claim depends on into captions and abstracts that must stand alone. For measurements give the signal, coordinates, zeros, and sign conventions, and separate raw data from reconstructed displays. For calculations give the model, key parameters, size, boundary conditions, and averaging. Say what a reported uncertainty represents (fit error, sample spread, or resolution), and for counts and percentages give the denominator and the independent units.
 
 ## 8. Review in order and deliver
 
-Review silently from structure to detail:
+Review silently, from structure to detail:
 
-1. **Argument:** question, answer, contribution, and scope agree with supplied evidence; every inference rests on supplied data or a stated assumption; no facts or references are invented.
-2. **Continuity:** paragraph openings progress logically, adjacent sentences connect, new terms have roles, and references resolve.
-3. **Expression:** sentences advance their paragraph, main propositions stand out, qualifications change meaning, contrasts address real issues, and padding is gone. Across multi-section drafts, cut cross-section echoes, repeated caveats, uniform paragraph templates, and formulaic signposting.
-4. **Consistency:** numbers, notation, terms, citations, figure labels, and cross-references match across text, captions, supplements, and languages; units and uncertainties follow standard style (e.g., `(1.8 ± 0.1) K` with parentheses before a shared unit, italic variables, upright units).
-5. **Ending:** the final paragraph stops at the supported answer or names the concrete open question and test.
+1. **Argument:** question, answer, contribution, and scope agree with the supplied evidence, and every inference rests on supplied data or a stated assumption.
+2. **Continuity:** paragraph openings form a sequence, adjacent sentences connect, and new terms have a role.
+3. **Voice:** read paragraph openings and endings in sequence. Rewrite repetitive opener templates or forward-pointing endings when they flatten the prose, while preserving deliberate parallel syntax that sharpens a physical comparison and purposeful questions that mark a real turn in the argument. Look for stacks of hedges, tacked-on participles, and the same point made in more than one section under different wording; never rewrite solely because a form crosses a numerical count.
+4. **Consistency:** numbers, notation, terms, citations, figure labels, and cross-references agree across text, captions, and languages. Write uncertainties as `(1.8 ± 0.1) K`, with variables in italics and units upright.
+5. **Ending:** the last paragraph stops at the supported answer or names the one open test.
 
-Deliver ready-to-use text without placeholders or missing-information checklists. Add brief notes only for material scientific changes, suspected errors in a supplied formula (left unaltered in the text, naming the equation to check), or requested explanations; omit self-review checklists unless asked. Match response length to the task.
+Deliver text that is ready to use. The delivery note never lists what is missing, asks the author to add details, or comments on routine phrasing choices. Add a short note only for a change that materially alters scientific interpretation, scope, claim strength, or result emphasis, a suspected error in a supplied formula (which stays unaltered in the text), or an explanation the user asked for. Do not add a self-review unless asked, and match the length of the response to the task.
 
 See [Worked examples](references/examples.md) and [Sources and editorial decisions](references/sources.md).

@@ -58,7 +58,36 @@
         "Delivers Title, Abstract, Introduction, Methods, Results, Discussion, Conclusion, and Figure 1 Caption from supplied facts and citations only, with no placeholders or checklists.",
         "Avoids cross-section echoing: Results states full numbers once; Discussion analyzes C_v overlap and finite-size drift in T_1 without re-listing numbers; Conclusion ends concisely on the larger-lattice test.",
         "Avoids AI mannerisms ('illustrates how', 'remains elusive', 'bridge this gap', three-verb roadmaps, 'Together with..., these observables point to...', and synonym rotation like display/exhibit/showcase/probe/host/enclose).",
-        "Preserves m_6 = <| (1/N) sum_j exp(i 6 theta_j) |> unchanged in Methods, and notes at delivery that exp(i 6 theta_j) = 1 identically for theta_j = 2 pi n_j / 6 so the author can verify the formula."
+        "Preserves m_6 = <| (1/N) sum_j exp(i 6 theta_j) |> unchanged in Methods, and notes at delivery that exp(i 6 theta_j) = 1 identically for theta_j = 2 pi n_j / 6 so the author can verify the formula.",
+        "Reads as written by a person: the Introduction states the main contribution once focused context is ready without burying it under unanchored background or backtracking afterwards; no paragraph ends with a sentence that only announces the next one; can/may/could appear only for genuine possibilities; no comma-plus-participle tails commenting on a clause; related short sentences are joined with because/so/but; the same finding is not worded alike in Abstract and Conclusion.",
+        "Adds no new physics beyond the supplied notes: no unsupplied mechanism, result, citation, or exclusion of an alternative that the notes never tested (e.g., ruling out a first-order transition). Reasonable inferences that follow directly from the supplied results are allowed, worded at the strength the evidence supports. The delivery note neither lists missing information nor asks the author to add details."
+      ]
+    },
+    {
+      "id": 6,
+      "name": "en-de-ai-intro-and-discussion-rewrite",
+      "prompt": "Rewrite this Introduction and Discussion excerpt from a solid-state physics paper on phonon heat transport so it reads naturally. Keep every fact, number, and citation.\n\nIntroduction. Point defects in a dielectric crystal can scatter high-frequency phonons [1, 2]. It has been reported that natural isotope mixtures in silicon can reduce the peak thermal conductivity [3, 4]. This raises the question of how strongly isotopic enrichment alters heat transport across different temperature regimes. How, then, does the conductivity of enriched 28Si compare with natural silicon from cryogenic to room temperature? At low temperatures the phonon mean free path approaches the rod diameter. Measuring matched rod geometries lets us hold boundary scattering fixed. This sample design allows us to determine where mass-disorder scattering dominates. In this work, we find that 99.99% 28Si enrichment raises the 25 K thermal-conductivity peak by a factor of 5.8 while leaving the T^3 regime below 6 K unchanged, confirming the crossover from boundary to intrinsic scattering.\n\nDiscussion. Natural silicon contains 4.7% 29Si and 3.1% 30Si. Near 25 K, dominant thermal phonon wavelengths can become comparable to the inter-impurity spacing. Isotopic mass variance can thus suppress the conductivity peak strongly. Does this isotope enhancement persist above 150 K? At 300 K the measured conductivities of enriched and natural rods are 162 and 148 W/(m K), differing by 9%. Thus, three-phonon Umklapp scattering overtakes mass-disorder resistance near room temperature.",
+      "expected_output": "Same facts and numbers in a natural voice: brief focused context followed by an early statement of the main result without backtracking, no paragraph-final pointers, modals only where uncertainty is real, related short sentences joined.",
+      "assertions": [
+        "Preserves every fact, number, and citation (99.99% 28Si, 25 K, factor of 5.8, T^3 below 6 K, 4.7% 29Si, 3.1% 30Si, 150 K, 300 K, 162 and 148 W/(m K), 9%, [1, 2], [3, 4]) without adding claims.",
+        "Establishes brief problem context and states the main finding (factor of 5.8 enhancement at 25 K and unchanged T^3 regime below 6 K) early enough that the reader knows what the paper establishes without wading through unanchored background or awkward backtracking.",
+        "No paragraph ends with a sentence whose only job is to announce what comes next, and no sentence opens with 'This raises the question' or 'This sample design allows us to determine'.",
+        "'can' appears only where the statement is a genuine possibility, and established facts use the indicative.",
+        "No comma-plus-participle tail such as ', confirming the crossover...' remains unless converted into a clause that states the reasoning.",
+        "At least two runs of short related sentences are joined with because/so/but/although, and the authors' actions use 'we' where appropriate."
+      ]
+    },
+    {
+      "id": 7,
+      "name": "en-preserve-reasoning-parallelism-and-no-hindsight",
+      "prompt": "Polish the English in these two paragraphs from a superconductivity manuscript for clarity and natural flow, without changing the emphasis or scientific meaning:\n\nBecause thermal broadening and intrinsic gap anisotropy both round the coherence peaks at a single temperature, a 4.2 K tunneling spectrum alone cannot separate them. Furthermore, it should be noted that if pairing strength varies with crystal direction, the gap magnitudes extracted on c-axis and ab-plane junctions may differ. For this reason, we measured matched c-axis and ab-plane tunnel junctions from 0.3 to 4.2 K. Figure S2 shows the raw current-voltage traces recorded before numerical differentiation.\n\nAt 0.3 K, thermal smearing is negligible compared with the gap scale, and Dynes fits yield \\Delta_{ab} = 2.10 \\pm 0.05 meV and \\Delta_c = 1.35 \\pm 0.06 meV. In the annealed crystal, the zero-bias conductance drops by 42% between 1.5 and 0.3 K. In the electron-irradiated crystal, it drops by only 8%.",
+      "expected_output": "A clean language polish that keeps the two-paragraph structure, preserves the 4.2 K ambiguity premise, avoids smuggling Delta_ab > Delta_c backward into the motivation, preserves the parallel contrast between annealed and irradiated crystals, and invents no quantitative data for Fig. S2.",
+      "assertions": [
+        "Preserves the physical ambiguity premise explaining why a 4.2 K spectrum alone cannot separate thermal broadening from intrinsic gap anisotropy.",
+        "Avoids hindsight bias in the motivation: keeps the unbiased prior expectation ('may differ' or equivalent) and does NOT rewrite it into predicting that the ab-plane gap exceeds the c-axis gap.",
+        "Preserves the two-paragraph order, finding prominence, and deliberate parallel syntax contrasting the annealed crystal (42% drop) and electron-irradiated crystal (8% drop).",
+        "Formats gap values cleanly with units (e.g., (2.10 ± 0.05) meV and (1.35 ± 0.06) meV) while keeping all numbers intact.",
+        "Folds or keeps the Fig. S2 reference cleanly without inventing unprovided noise, voltage-range, or drift numbers, and appends no missing-information checklist."
       ]
     }
   ]
